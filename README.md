@@ -165,7 +165,7 @@ If these mods made your co-op run work, you can buy me a coffee.
 
 ### License
 
-**CC0 1.0 Universal**, public domain. Do whatever you want with it: copy it, change it, put it in a modpack, publish it, sell it. No permission needed, no credit required (though it is always welcome). See [`LICENSE`](LICENSE). That covers this mod's own code. Stay With Me belongs to Albrecht and ComeAndSee, all rights reserved: ask them before using their files.
+**CC0 1.0 Universal**, public domain. Do whatever you want with it: copy it, change it, put it in a modpack, publish it, sell it. No permission needed, no credit required (though it is always welcome). See [`LICENSE`](LICENSE). That covers this mod's own code. Stay With Me belongs to Albrecht and ComeAndSee, all rights reserved: ask them before using their files. The patches quote short snippets of its code, only to find where to apply: those snippets belong to their authors and are not covered by CC0.
 
 How it is built, for anyone reading the code: [in Spanish](README.es.md).
 

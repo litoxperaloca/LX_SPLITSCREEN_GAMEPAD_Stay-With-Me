@@ -165,7 +165,7 @@ Si estos mods te arreglaron el coop, podés invitarme un café.
 
 ### Licencia
 
-**CC0 1.0 Universal**, dominio público. Hacé lo que quieras: copialo, modificalo, metelo en un modpack, publicalo, vendelo. No hace falta permiso ni crédito (aunque siempre se agradece). Ver [`LICENSE`](LICENSE). Eso vale para el código de este mod. Stay With Me es de Albrecht y ComeAndSee, con todos los derechos reservados: pediles permiso antes de usar sus archivos.
+**CC0 1.0 Universal**, dominio público. Hacé lo que quieras: copialo, modificalo, metelo en un modpack, publicalo, vendelo. No hace falta permiso ni crédito (aunque siempre se agradece). Ver [`LICENSE`](LICENSE). Eso vale para el código de este mod. Stay With Me es de Albrecht y ComeAndSee, con todos los derechos reservados: pediles permiso antes de usar sus archivos. Los parches citan fragmentos cortos de su código, solo para ubicar dónde aplicarse: esos fragmentos son de sus autores y no entran en la CC0.
 
 <details>
 <summary><b>Cómo está hecho</b></summary>
