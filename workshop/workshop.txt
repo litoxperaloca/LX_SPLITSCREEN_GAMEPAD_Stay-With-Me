@@ -1,0 +1,62 @@
+version=1
+id=
+title=LX Stay With Me Split-Screen + Gamepad [B42]
+description=[h1]LX Stay With Me Split-Screen + Gamepad[/h1]
+description=Splitscreen / split screen / local couch co-op and controller / gamepad patch for Stay With Me, on Project Zomboid Build 42 (B42). 1 to 4 players, one PC, a controller each.
+description=Stay With Me is made for one player with a mouse. In split-screen the second player could not talk to her, and she could shoot them. Here she is a companion for everybody.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]One companion for everybody[/b] - She follows whoever asks and obeys whoever gave the last order.
+description=[*][b]If one of you dies, she stays with the others[/b] - Mourning starts when nobody is left.
+description=[*][b]Your own wheel, menu and window[/b] - On your own part of the screen. D-pad up opens the wheel.
+description=[*][b]Everything with a controller[/b] - Clothes, looks, skills, home, chores, looting, areas, typing her name.
+description=[*][b]She never shoots a player[/b] - And she does not scare them like a zombie.
+description=[*][b]Bubble, subtitles and markers for each player[/b] - They stay on their half.
+description=[*][b]Lighter[/b] - With 300 zombies loaded, 29% less work per frame in our measurements.
+description=[/list]
+description=[b]Early version:[/b] tested outside the game so far. If something breaks, tell me which window and which player. Online play is not tested.
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3800989007]Stay With Me[/url]. Load this one AFTER it.
+description=Nothing of Stay With Me is redistributed: its files are read from your installed copy and patched in memory.
+description=[b]License:[/b] CC0 1.0 for this mod's code. [b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Stay-With-Me]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Parche de pantalla dividida (splitscreen, split screen, coop local) y mandos (controller, gamepad) para Stay With Me, en Project Zomboid Build 42 (B42). De 1 a 4 jugadores, una PC, un mando cada uno.
+description=Stay With Me está hecho para un jugador con mouse. En pantalla dividida, el segundo no podía hablarle y ella le podía disparar. Acá es la compañera de todos.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]Una compañera para todos[/b] - Sigue a quien se lo pide y obedece a quien dio la última orden.
+description=[*][b]Si muere uno, se queda con los demás[/b] - El duelo empieza cuando no queda nadie.
+description=[*][b]Tu rueda, tu menú y tu ventana[/b] - En tu parte de la pantalla. La rueda se abre con cruceta arriba.
+description=[*][b]Todo con el mando[/b] - Ropa, aspecto, habilidades, casa, tareas, botín, zonas, escribirle el nombre.
+description=[*][b]No le dispara a ningún jugador[/b] - Ni los asusta como un zombi.
+description=[*][b]Globo, subtítulos y marcas para cada jugador[/b] - No pisan la otra mitad.
+description=[*][b]Más liviano[/b] - Con 300 zombis cargados, 29 % menos de trabajo por cuadro en nuestras mediciones.
+description=[/list]
+description=[b]Versión temprana:[/b] por ahora probada fuera del juego. Si algo falla, contame en qué ventana y con qué jugador. En línea no está probado.
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3800989007]Stay With Me[/url]. Cargá este DESPUÉS.
+description=No se redistribuye nada de Stay With Me: sus archivos se leen de tu copia instalada y se parchean en memoria.
+description=[b]Licencia:[/b] CC0 1.0 para el código de este mod. [b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Stay-With-Me]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Поддержка разделённого экрана (splitscreen, локальный кооп) и геймпадов для Stay With Me в Project Zomboid Build 42 (B42). От 1 до 4 игроков.
+description=[list]
+description=[*][b]Одна спутница на всех[/b] - Идёт за тем, кто позвал, и слушается последнего приказа.
+description=[*][b]Если один погиб, она остаётся с другими[/b] - Траур начинается, когда не осталось никого.
+description=[*][b]Своё колесо, меню и окно[/b] - На своей части экрана. Колесо: крестовина вверх.
+description=[*][b]Всё с геймпада[/b] - Одежда, внешность, навыки, дом, дела, зоны.
+description=[*][b]Она не стреляет в игроков[/b] - И не пугает их.
+description=[/list]
+description=[b]Ранняя версия:[/b] об ошибках пишите на GitHub.
+description=[b]Требует:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3800989007]Stay With Me[/url]. Загружать ПОСЛЕ него.
+description=[b]Подробности:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Stay-With-Me]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+description=
+description=[b]More LX mods for split-screen / Más mods LX / Ещё моды LX:[/b] [url=https://steamcommunity.com/id/litoxperaloca/myworkshopfiles/?appid=108600]Steam Workshop[/url]
+tags=Build 42;Multiplayer;Misc
+visibility=public

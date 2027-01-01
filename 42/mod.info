@@ -1,0 +1,15 @@
+name=LX Stay With Me Split-Screen + Gamepad [B42]
+id=LX_SPLITSCREEN_GAMEPAD_Stay-With-Me
+author=litoxperaloca
+description=[EN] Stay With Me for 1 to 4 players on one PC, with a controller each. She is one companion for everybody: she follows whoever asks her to, obeys whoever gave the last order, and if that player dies she stays with the others. Every player gets her wheel, her full menu, her inventory, her speech bubble and her windows on their own part of the screen, and all of it works with a controller: clothes, looks, skills, home, chores, work areas. She no longer shoots the second player or scares them. It also runs lighter with many zombies around. Nothing of Stay With Me is redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen. Must load AFTER it.
+description=<LINE>
+description=[ES] Stay With Me para 1 a 4 jugadores en la misma PC, con un mando cada uno. Ella es una sola compañera para todos: sigue a quien se lo pide, obedece a quien dio la última orden y, si esa persona muere, se queda con los demás. Cada jugador tiene la rueda, el menú completo, el inventario, el globo de diálogo y las ventanas de ella en su parte de la pantalla, y todo se maneja con el mando: ropa, aspecto, habilidades, casa, tareas, zonas de trabajo. Ya no le dispara al segundo jugador ni lo asusta. Además anda más liviano con muchos zombis cerca. No se redistribuye nada de Stay With Me: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla. Debe cargar DESPUÉS.
+description=<LINE>
+description=[RU] Stay With Me для 1–4 игроков за одним ПК, у каждого свой геймпад. Спутница одна на всех: идёт за тем, кто позвал, слушается того, кто приказал последним, а если этот игрок погиб, остаётся с другими. У каждого на своей части экрана её колесо, полное меню, инвентарь, реплики и окна, и всё работает с геймпада. Она больше не стреляет во второго игрока и не пугает его. При большом числе зомби мод работает легче. Файлы Stay With Me не распространяются: они читаются из вашей копии и меняются в памяти. Загружать ПОСЛЕ него.
+modversion=0.1.0
+versionMin=42.23
+poster=poster.png
+icon=icon.png
+url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Stay-With-Me
+require=\Bridge
+loadModAfter=\Bridge
